@@ -646,9 +646,11 @@ EOF
   sub create_copyright_section {
     my ($self, $line) = @_;
     my $copyright = $line;
-    if ($line =~ m/^#\s*Copyright\s*/) {
+    # Only recognize SUSE notices when SUSE is the copyright holder.
+    if ($line =~ m/^#\s*Copyright\s*(?:\(c\)\s*)?[\d,\s-]*SUSE\b/i) {
       $copyright =~ s{\s*(\d+|copyrights?|\(c\)|suse|LLC|contributors|linux|products|gmbh|nuremberg|n..?rnberg|germany|\W+)\s*}{}gi;
-      if (length($copyright) <= 5) {    # not much left
+      # The remaining text may be "AG" (SUSE Linux AG) or "and" (... and contributors).
+      if ($copyright =~ m/^(?:AG|and)?$/i) {
         $self->find("preamble")->add_suse_copyright();
         # return true if suse copyright string
         return 1;

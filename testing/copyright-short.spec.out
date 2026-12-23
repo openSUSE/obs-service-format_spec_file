@@ -1,0 +1,32 @@
+#
+# spec file for package copyright-short
+#
+# Copyright (c) 2021 SUSE LLC and contributors
+#
+# All modifications and additions to the file contributed by third parties
+# remain the property of their copyright owners, unless otherwise agreed
+# upon. The license for this file, and modifications and additions to the
+# file, is the same license as for the pristine package itself (unless the
+# license for the pristine package is not an Open Source License, in which
+# case the license is the MIT License). An "Open Source License" is a
+# license that conforms to the Open Source Definition (Version 1.9)
+# published by the Open Source Initiative.
+
+# Please submit bugfixes or comments via https://bugs.opensuse.org/
+#
+# Copyright (c) 2020 cunix
+# Copyright (c) 2020 Z
+# Copyright (c) 2020 Longco
+# Copyright (c) 2020 Q <q@suse.de>
+# Copyright (c) 2020 Linux
+# Copyright (c) 2020 openSUSE
+# Copyright (c) 2020 SUSE and X
+# Copyright (c) 2020 Novell, Inc.
+#
+# Third-party notice must remain intact.
+#
+
+
+Name:           copyright-short
+
+%changelog
